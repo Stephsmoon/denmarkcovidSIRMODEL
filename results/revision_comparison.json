@@ -1,0 +1,6 @@
+{
+  "full52_rmse_max_change": 1.0634539648890495e-07,
+  "full52_mae_max_change": 0.007903891917521833,
+  "early_holdout_rmse_max_change": 0.3183502458050498,
+  "early_holdout_mae_max_change": 0.3768349508754909
+}

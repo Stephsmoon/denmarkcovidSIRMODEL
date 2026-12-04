@@ -1,0 +1,12 @@
+{
+  "SIR": {
+    "max_difference_from_scipy_people": 0.021683422848582268
+  },
+  "TwoRateSIR": {
+    "max_difference_from_scipy_people": 0.0046174367889761925
+  },
+  "SIRS": {
+    "max_difference_from_scipy_people": 0.002628569956868887
+  },
+  "data_checks": "passed: geography, row count, weekly aggregation, and cumulative reconciliation"
+}
